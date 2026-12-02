@@ -3,7 +3,7 @@
 > Interested in applied ML and mathematics.  
 > I like building stuff on the internet.
 
-[More about me →](https://avinsio.vercel.app/)
+[More about me →](www.avinsio.in)
 
 ![Profile views](https://komarev.com/ghpvc/?username=avinsio&color=green)
 
